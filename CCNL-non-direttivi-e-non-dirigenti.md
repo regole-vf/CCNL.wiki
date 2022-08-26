@@ -17,7 +17,7 @@ disapplicato articolo 28 del contratto collettivo nazionale di lavoro del 24 apr
 
 Art. 15 DPR 121/2022: anticipo di € 5000 per spese legali.
 
-Art. 18 del decreto-legge 25 marzo 1997, n. 67, convertito con legge 23 maggio 1997, n. 135: disciplina dei rimborsi
+Art. 18 del decreto-legge 25 marzo 1997, n. 67, convertito con legge 23 maggio 1997, n. 135: Disciplina dei rimborsi
 
 ## Orario di servizio
 
