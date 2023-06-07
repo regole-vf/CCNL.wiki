@@ -21,13 +21,114 @@ Art. 18 del decreto-legge 25 marzo 1997, n. 67, convertito con legge 23 maggio 1
 
 ## Orario di servizio
 
-Art. 7 DPR 7 maggio 2008 con modifiche art. 16 DPR 121/2022:
+### Art. 7 DPR 7 maggio 2008 con modifiche art. 16 DPR 121/2022
+1. L’orario di servizio delle strutture operative centrali e territoriali in cui si
+articola il Corpo nazionale dei vigili del fuoco è fissato,
+di norma, in ventiquattro ore continuative.
+
+2. L’orario di servizio degli uffici non operativi centrali e territoriali del Corpo nazionale dei vigili del fuoco
+è fissato di norma dalle ore 8.00 alle ore 18.00 dal lunedì
+al venerdì ed è articolato al fine di accrescere l’efficienza dell’Amministrazione tenendo presenti le finalità e gli
+obiettivi da realizzare e le prestazioni da assicurare, secondo modalità maggiormente rispondenti alle esigenze
+della utenza in generale.
 
 ## Orario di lavoro
 
-Art. 8 DPR 7 maggio 2008 con modifiche art. 17 DPR 121/2022:
+### Art. 8 DPR 7 maggio 2008 con modifiche art. 17 DPR 121/2022
 
-CCNL 30 luglio 2002 art. 23: orario giornalieri, rientri
+1. Per orario di lavoro si intende il periodo di tempo giornaliero
+durante   il   quale   ciascun  dipendente  assicura  la  prestazione
+lavorativa nell'ambito dell'orario di servizio.
+
+1-bis. Il personale di cui al titolo I, capo I e capo
+II, del decreto legislativo 13 ottobre 2005, n. 217, addetto
+all’attività di soccorso, svolge turni continuativi di ser-
+vizio aventi, in linea generale, la seguente articolazione:
+dodici ore di lavoro diurno, di seguito indicato “turno
+diurno”, ventiquattro ore di riposo, dodici ore di lavoro
+comprensive delle ore notturne, di seguito indicato “turno
+notturno”, quarantotto ore di riposo, nel presente decreto
+definita turnazione 12/24 – 12/48, di norma articolato in
+orario 8:00-20:00 e 20:00-8:00. Sono ammesse diverse
+articolazioni dei turni continuativi di servizio assicurando
+almeno 11 ore di riposo tra due turni di lavoro.
+
+1-ter. Il personale impiegato nei turni di servizio
+di cui al comma 1-bis effettua 1.602 ore di lavoro all’an-
+no corrispondenti a 133,5 turni di servizio di dodici ore
+ciascuno, al netto del congedo ordinario. Sono fatte salve
+le assenze normativamente o contrattualmente previste.
+
+1-quater. Le ulteriori ore prestate in eccedenza,
+per effetto della articolazione dei turni di servizio di cui
+al comma 1-bis, sono compensate con turni di riposo pro-
+grammati nel calendario annuale
+
+2. L'orario  di  lavoro  e'  di  36  ore  settimanali per tutto il
+personale.  Esso  e'  articolato  su  cinque  giorni,  fatte salve le
+esigenze  di  servizio  da erogarsi con carattere di continuita', che
+richiedano   orari  continuativi,  anche  nelle  ore  pomeridiane,  o
+prestazioni  per  tutti  i  giorni  della  settimana o che presentano
+particolari esigenze di collegamento con le strutture di altri uffici
+pubblici.
+
+3. L'orario  di  lavoro  e' funzionale all'orario di servizio e di
+apertura  al  pubblico. Le rispettive articolazioni sono determinate dai
+dirigenti responsabili degli uffici garantendo la concertazione di cui all’articolo 35.
+A tal fine,  l'orario  di  lavoro  viene determinato sulla base di seguenti
+criteri:
+    ottimizzazione dell'impiego delle risorse umane;
+    miglioramento della qualita' delle prestazioni;
+    ampliamento della fruibilita' dei servizi da parte dell'utenza;
+    miglioramento  dei  rapporti funzionali con altri uffici ed altre
+amministrazioni.
+Per la realizzazione dei suddetti criteri possono essere adottate,
+anche coesistendo, le seguenti tipologie di orario:
+  orario articolato su 5 giorni: si attua con la prosecuzione della
+prestazione   lavorativa   nelle   ore  pomeridiane;  le  prestazioni
+pomeridiane possono avere durata e collocazione diversificata fino al
+completamento dell'orario di obbligo;
+  l'orario  articolato  su  6  giorni  si svolge di norma per 6 ore
+continuative antimeridiane;
+  orario  flessibile:  si  realizza  con  la  previsione  di  fasce
+temporali entro le quali sono consentiti l'inizio ed il termine della
+prestazione lavorativa giornaliera;
+  turnazioni  nel  caso  di  attivita'  i  cui  risultati non siano
+conseguibili mediante l'adozione di altre tipologie di orario;
+  orario plurisettimanale: consiste nel ricorso alla programmazione
+di calendari di lavoro plurisettimanali e annuali con orari superiori
+o inferiori  alle  trentasei  ore settimanali nel rispetto del monte
+ore.
+
+4. Sono   fatte   salve  le  esigenze  degli  uffici  individuati
+nell'allegato  1  al  decreto ministeriale n. 151 del 22 aprile 1999,
+che  potranno adottare un orario di lavoro individuale superiore ai 5
+giorni   settimanali.   In   tali  uffici,  e'  possibile,  tuttavia,
+articolare l'orario di lavoro dei dipendenti su 5 giorni spostando la
+giornata  di  riposo  infrasettimanale,  di regola coincidente con il
+sabato, in altro giorno garantendo la concertazione di cui all’articolo 35.
+
+5.  Dopo  massimo 6 ore continuative di lavoro deve essere prevista
+una  pausa  che comunque non puo' essere inferiore ai 30 minuti. Sono
+fatte salve le condizioni diversamente disciplinate.
+
+6. Nell'articolazione dell'orario ordinario puo' essere ammessa, se
+concordata  in ambito locale, garantendo la concertazione di cui all’articolo 35,
+la seguente flessibilità in entrata ed in uscita che, di norma, potrà essere pari a:
+a) fino a un’ora di anticipo;
+b) fino a un’ora di ritardo.
+L'orario  flessibile deve essere considerato un sistema rigidamente
+programmato.   Eventuali   ritardi  in  entrata,  cosi'  come  uscite
+anticipate, devono essere recuperati.
+Nessun  recupero  puo'  essere  concesso per spontanei anticipi e/o
+prolungamenti dell'orario di lavoro.
+
+ 
+
+
+
+
+### CCNL 30 luglio 2002 art. 23: orario giornalieri, rientri
 
 CCNL 30 luglio 2002 art. 25: lavoro straordinario giornalieri
 
