@@ -196,9 +196,11 @@ CCNL 30 luglio 2002 art. 53:
 
 CCNL 24 aprile 2002 art. 29: 
 
-## Mensa
+## Mensa e buoni pasto
 
 Art. 22 DPR 121/2022
+
+Per il numero di pasti in missione, art. 14 DPR 121/2022.
 
 ## Assegnazione temporanea
 
